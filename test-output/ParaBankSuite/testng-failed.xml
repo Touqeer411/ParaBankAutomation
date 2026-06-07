@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [ParaBankSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="AllTests(failed)">
+    <classes>
+      <class name="tests.TransferFundsTest">
+        <methods>
+          <include name="transferFundsInvalidAmount"/>
+        </methods>
+      </class> <!-- tests.TransferFundsTest -->
+      <class name="tests.AccountOverviewTest">
+        <methods>
+          <include name="verifyAccountDetailsDisplayed"/>
+        </methods>
+      </class> <!-- tests.AccountOverviewTest -->
+      <class name="tests.BillPayTest">
+        <methods>
+          <include name="verifyBillPaymentConfirmationMessage"/>
+        </methods>
+      </class> <!-- tests.BillPayTest -->
+      <class name="tests.LogoutTest">
+        <methods>
+          <include name="verifySessionTerminationAfterLogout"/>
+        </methods>
+      </class> <!-- tests.LogoutTest -->
+    </classes>
+  </test> <!-- AllTests(failed) -->
+</suite> <!-- Failed suite [ParaBankSuite] -->
